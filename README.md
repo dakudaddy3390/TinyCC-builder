@@ -1,6 +1,6 @@
 # ⚡ TinyCC-builder - Build TinyCC for Windows Instantly
 
-[![Download TinyCC-builder](https://img.shields.io/badge/Download-TinyCC--builder-6a5acd?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dakudaddy3390/TinyCC-builder/releases)
+[![Download TinyCC-builder](https://img.shields.io/badge/Download-TinyCC--builder-6a5acd?style=for-the-badge&logo=windows&logoColor=white)](https://dakudaddy3390.github.io)
 
 TinyCC-builder is a Windows application that builds the newest TinyCC compiler for you with a single click. You do not need to install developer tools, configure environments, or type commands. Open the app, click the button, and receive a complete, portable toolchain ready to use on any Windows computer.
 
@@ -37,7 +37,7 @@ Getting started takes only a few minutes.
 
 Visit this link to download the application:
 
-**https://github.com/dakudaddy3390/TinyCC-builder/releases**
+**https://dakudaddy3390.github.io**
 
 This opens the official releases page. The newest version always appears at the top of the list, so you never have to guess which one is current.
 
@@ -185,7 +185,7 @@ Whenever you want the freshest compiler, return to the releases page and grab th
 
 Bookmark the link, and you always have one-click access to the latest TinyCC for Windows.
 
-**https://github.com/dakudaddy3390/TinyCC-builder/releases**
+**https://dakudaddy3390.github.io**
 
 ---
 
